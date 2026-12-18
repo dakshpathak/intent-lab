@@ -1,0 +1,70 @@
+{"text": "need to see a doctor for my back pain this week", "label": "book_appointment"}
+{"text": "my son has fever can he be seen today", "label": "book_appointment"}
+{"text": "is doctor sharma free on thursday afternoon", "label": "book_appointment"}
+{"text": "want to get my teeth checked sometime next week", "label": "book_appointment"}
+{"text": "can you put me down for a checkup", "label": "book_appointment"}
+{"text": "i would like a slot for my mother on sunday", "label": "book_appointment"}
+{"text": "any opening with the dermatologist this month", "label": "book_appointment"}
+{"text": "i want to come for a general checkup", "label": "book_appointment"}
+{"text": "fix an appointment for blood work friday morning", "label": "book_appointment"}
+{"text": "can my wife get an eye test tomorrow", "label": "book_appointment"}
+{"text": "i booked for thursday but i wont be able to come so cancel", "label": "cancel_appointment"}
+{"text": "please remove my name from tomorrows list", "label": "cancel_appointment"}
+{"text": "not coming for the cleaning cancel it", "label": "cancel_appointment"}
+{"text": "my fever is gone so cancel the visit", "label": "cancel_appointment"}
+{"text": "something came up cancel my slot", "label": "cancel_appointment"}
+{"text": "i want to cancel the appointment i made yesterday", "label": "cancel_appointment"}
+{"text": "cancel booking number 482913", "label": "cancel_appointment"}
+{"text": "we dont need the appointment anymore", "label": "cancel_appointment"}
+{"text": "forget the booking i made for my dad", "label": "cancel_appointment"}
+{"text": "kindly cancel the xray appointment", "label": "cancel_appointment"}
+{"text": "can i come at 5 instead of 3", "label": "reschedule_appointment"}
+{"text": "move my thursday visit to saturday", "label": "reschedule_appointment"}
+{"text": "i need a different time for my checkup", "label": "reschedule_appointment"}
+{"text": "can the appointment be next week instead", "label": "reschedule_appointment"}
+{"text": "i am running late can we shift to evening", "label": "reschedule_appointment"}
+{"text": "change my booking to the morning slot", "label": "reschedule_appointment"}
+{"text": "is it possible to postpone to friday", "label": "reschedule_appointment"}
+{"text": "i want to change the date of my appointment", "label": "reschedule_appointment"}
+{"text": "make it wednesday instead of tuesday", "label": "reschedule_appointment"}
+{"text": "please reschedule my sons vaccination", "label": "reschedule_appointment"}
+{"text": "what will a root canal set me back", "label": "price_question"}
+{"text": "how much is a dental cleaning here", "label": "price_question"}
+{"text": "is the first consultation free", "label": "price_question"}
+{"text": "what do you charge for a full body checkup", "label": "price_question"}
+{"text": "cost of blood sugar test", "label": "price_question"}
+{"text": "how much is the doctors fee for kids", "label": "price_question"}
+{"text": "do follow up visits cost money", "label": "price_question"}
+{"text": "whats the rate for physiotherapy per session", "label": "price_question"}
+{"text": "how expensive is an mri", "label": "price_question"}
+{"text": "what is the price for an eye test", "label": "price_question"}
+{"text": "what are your timings on sunday", "label": "clinic_info"}
+{"text": "how do i reach the clinic from the metro", "label": "clinic_info"}
+{"text": "do you have parking for cars", "label": "clinic_info"}
+{"text": "is the clinic open on diwali", "label": "clinic_info"}
+{"text": "which insurance companies do you work with", "label": "clinic_info"}
+{"text": "can i pay with credit card", "label": "clinic_info"}
+{"text": "where exactly are you", "label": "clinic_info"}
+{"text": "do i need to bring old reports", "label": "clinic_info"}
+{"text": "is there a lift in the building", "label": "clinic_info"}
+{"text": "till what time are you open tonight", "label": "clinic_info"}
+{"text": "can i please speak with the receptionist", "label": "talk_to_human"}
+{"text": "i want a real human not a bot", "label": "talk_to_human"}
+{"text": "get me someone who can help", "label": "talk_to_human"}
+{"text": "transfer this call to a person", "label": "talk_to_human"}
+{"text": "i need to talk to a staff member", "label": "talk_to_human"}
+{"text": "connect me with the nurse", "label": "talk_to_human"}
+{"text": "stop and let me talk to someone", "label": "talk_to_human"}
+{"text": "is anybody there i want a person", "label": "talk_to_human"}
+{"text": "i would rather talk to a human being", "label": "talk_to_human"}
+{"text": "please pass me to the front desk", "label": "talk_to_human"}
+{"text": "whats the score of the india match", "label": "out_of_scope"}
+{"text": "recommend a good movie", "label": "out_of_scope"}
+{"text": "how do i make biryani", "label": "out_of_scope"}
+{"text": "what time is it in london", "label": "out_of_scope"}
+{"text": "can you book a train ticket", "label": "out_of_scope"}
+{"text": "who is the prime minister", "label": "out_of_scope"}
+{"text": "translate hello to french", "label": "out_of_scope"}
+{"text": "whats bitcoin price today", "label": "out_of_scope"}
+{"text": "set an alarm for 6", "label": "out_of_scope"}
+{"text": "tell me something interesting", "label": "out_of_scope"}

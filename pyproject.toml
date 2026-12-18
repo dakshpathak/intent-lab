@@ -1,0 +1,16 @@
+[project]
+name = "intent-lab"
+version = "0.1.0"
+description = "Intent routing for a clinic voice agent: TensorFlow/Keras vs PyTorch vs TF-IDF, tracked in MLflow, served with FastAPI."
+requires-python = ">=3.11"
+dependencies = ["fastapi>=0.115", "uvicorn>=0.30", "pydantic>=2", "scikit-learn>=1.5", "numpy"]
+
+[project.optional-dependencies]
+train = ["tensorflow-cpu>=2.17", "torch>=2.4", "mlflow>=2.16"]
+dev = ["pytest>=8", "httpx", "torch>=2.4"]
+
+[tool.setuptools]
+packages = ["intentlab"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
